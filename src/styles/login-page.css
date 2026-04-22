@@ -6,7 +6,7 @@
   min-height: 100vh;
   overflow: hidden;
   background: #ffffff;
-  padding: 40px;
+  padding: 24px;
   box-sizing: border-box;
 }
 
@@ -16,42 +16,42 @@
 
 .background-strip-left,
 .background-strip-right {
-  top: 8.5rem;
-  width: 24.5%;
-  height: 44.5rem;
-  background: #d4e7fb;
+  top: 56px;
+  width: 25%;
+  height: 84%;
+  background: #d7e9fb;
 }
 
 .background-strip-left {
-  left: 9.5%;
+  left: 7.8%;
 }
 
 .background-strip-right {
-  right: 8%;
+  right: 7.8%;
 }
 
 .background-strip-center {
   top: 0;
-  left: 34.5%;
-  width: 33%;
+  left: 32.8%;
+  width: 34.4%;
   height: 100%;
-  background: #145f9d;
+  background: #165f9d;
 }
 
 .login-card {
   position: relative;
   z-index: 1;
   display: grid;
-  grid-template-columns: 1fr 0.9fr;
-  width: min(1120px, 100%);
-  min-height: 590px;
+  grid-template-columns: 1.08fr 0.92fr;
+  width: min(950px, calc(100% - 120px));
+  min-height: 484px;
   background: #ffffff;
-  box-shadow: 0 0 0 1px rgba(19, 95, 157, 0.08);
+  box-shadow: 0 0 0 1px rgba(19, 95, 157, 0.04);
 }
 
 .info-panel,
 .sign-in-panel {
-  padding: 84px 68px;
+  padding: 74px 56px;
   box-sizing: border-box;
 }
 
@@ -62,11 +62,11 @@
 }
 
 .info-panel h1 {
-  margin: 0 0 28px;
-  color: #0f5ba0;
-  font-size: 2.45rem;
+  margin: 0 0 26px;
+  color: #0f5da1;
+  font-size: 1.52rem;
   font-weight: 500;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
 }
 
 .module-list {
@@ -78,10 +78,10 @@
 .module-list li {
   display: flex;
   align-items: center;
-  gap: 16px;
-  margin-bottom: 22px;
-  color: #101010;
-  font-size: 1rem;
+  gap: 14px;
+  margin-bottom: 16px;
+  color: #1b1b1b;
+  font-size: 0.92rem;
   line-height: 1.2;
 }
 
@@ -89,18 +89,18 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   flex-shrink: 0;
-  color: #0f5ba0;
+  color: #0f5da1;
 }
 
 .module-icon svg {
-  width: 24px;
-  height: 24px;
+  width: 20px;
+  height: 20px;
   fill: none;
   stroke: currentColor;
-  stroke-width: 1.8;
+  stroke-width: 1.9;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
@@ -108,21 +108,21 @@
 .sign-in-panel {
   display: flex;
   align-items: center;
-  border-left: 1px solid #f0c698;
+  border-left: 1px solid #ffd4b1;
 }
 
 .sign-in-box {
   width: 100%;
-  max-width: 372px;
+  max-width: 308px;
   margin: 0 auto;
 }
 
 .sign-in-box h2 {
-  margin: 0 0 32px;
-  padding-bottom: 4px;
-  border-bottom: 1px solid #6a86be;
+  margin: 0 0 26px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #8098c7;
   color: #111111;
-  font-size: 1.15rem;
+  font-size: 1.1rem;
   font-weight: 500;
   letter-spacing: 0.01em;
 }
@@ -130,7 +130,7 @@
 .sign-in-form {
   display: flex;
   flex-direction: column;
-  gap: 18px;
+  gap: 16px;
 }
 
 .input-wrap {
@@ -140,18 +140,18 @@
 }
 
 .input-wrap span {
-  color: #7d7d7d;
-  font-size: 0.74rem;
+  color: #8a8a8a;
+  font-size: 0.72rem;
 }
 
 .input-wrap input {
   width: 100%;
-  padding: 16px 14px;
-  border: 1px solid #6a93ca;
-  border-radius: 10px;
-  background: #e7effd;
+  padding: 13px 12px;
+  border: 1px solid #78a0d7;
+  border-radius: 8px;
+  background: #eaf1ff;
   color: #101010;
-  font-size: 0.95rem;
+  font-size: 0.84rem;
   box-sizing: border-box;
   outline: none;
 }
@@ -162,13 +162,14 @@
 }
 
 .sign-in-form button {
-  margin-top: 10px;
-  padding: 10px 16px;
+  margin-top: 8px;
+  padding: 8px 16px;
   border: 0;
-  border-radius: 8px;
-  background: #135ea0;
+  border-radius: 7px;
+  background: #165f9d;
   color: #ffffff;
-  font-size: 1rem;
+  font-size: 0.92rem;
+  font-weight: 500;
   cursor: pointer;
 }
 
@@ -176,12 +177,12 @@
   display: flex;
   justify-content: space-between;
   gap: 16px;
-  margin-top: 22px;
+  margin-top: 14px;
 }
 
 .account-links a {
   color: #111111;
-  font-size: 0.95rem;
+  font-size: 0.78rem;
 }
 
 @media (max-width: 980px) {
@@ -197,6 +198,7 @@
 
   .login-card {
     grid-template-columns: 1fr;
+    width: min(720px, 100%);
   }
 
   .info-panel,
@@ -211,6 +213,10 @@
 
   .info-panel h1 {
     font-size: 2rem;
+  }
+
+  .sign-in-box {
+    max-width: 100%;
   }
 }
 
