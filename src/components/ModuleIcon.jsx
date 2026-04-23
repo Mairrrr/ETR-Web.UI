@@ -1,3 +1,7 @@
+
+import accountReceivablesIcon from '../assets/icons/account-receivables.jpg';
+import accountPayablesIcon from '../assets/icons/account-payables.jpg';
+
 function ModuleIcon({ type }) {
   switch (type) {
     case 'analytics':
@@ -28,22 +32,9 @@ function ModuleIcon({ type }) {
         </svg>
       );
     case 'wallet':
-      return (
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M6 7.5V5.5L17 5.5" />
-          <path d="M5 8.5H18.5V18.5H5.5C4.67157 18.5 4 17.8284 4 17V10C4 9.17157 4.67157 8.5 5.5 8.5H5Z" />
-          <path d="M14.5 13.5H19.5V10.5H14.5C13.6716 10.5 13 11.1716 13 12C13 12.8284 13.6716 13.5 14.5 13.5Z" />
-        </svg>
-      );
+      return <img src={accountPayablesIcon} alt="" className="custom-module-icon" />;
     case 'cashflow':
-      return (
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M10 6.5H7C5.34315 6.5 4 7.84315 4 9.5V14.5C4 16.1569 5.34315 17.5 7 17.5H10" />
-          <path d="M8 4.5L4 8.5L8 12.5" />
-          <path d="M14 17.5H17C18.6569 17.5 20 16.1569 20 14.5V9.5C20 7.84315 18.6569 6.5 17 6.5H14" />
-          <path d="M16 11.5L20 15.5L16 19.5" />
-        </svg>
-      );
+      return <img src={accountReceivablesIcon} alt="" className="custom-module-icon" />;
     case 'calculator':
       return (
         <svg viewBox="0 0 24 24" aria-hidden="true">

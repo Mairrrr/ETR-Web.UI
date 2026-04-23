@@ -32,7 +32,7 @@ function LoginPage() {
             <form className="sign-in-form">
               <label className="input-wrap">
                 <span>Email Address</span>
-                <input type="email" defaultValue="rizalynbirung04@gmail.com" />
+                <input type="email" defaultValue="Marcvincent@gmail.com" />
               </label>
 
               <label className="input-wrap">
